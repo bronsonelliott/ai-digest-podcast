@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>AI Daily Digest</title>
+    <link>https://bronsonelliott.github.io/ai-digest-podcast</link>
+    <language>en-us</language>
+    <description>Daily AI newsletter briefing -- the signal, not the noise. Synthesized from 30+ newsletters every morning.</description>
+    <itunes:author>Bronson Elliott</itunes:author>
+    <itunes:owner>
+      <itunes:name>Bronson Elliott</itunes:name>
+      <itunes:email>bronson.elliott@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://bronsonelliott.github.io/ai-digest-podcast/cover.jpg"/>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <atom:link href="https://bronsonelliott.github.io/ai-digest-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sat, 26 Dec 2026 05:00:04 -0600</lastBuildDate>
+
+    <!-- EPISODES_START -->
+    <item>
+      <title>AI Daily Digest - December 26, 2026</title>
+      <description>Daily AI newsletter briefing for December 26, 2026.</description>
+      <enclosure url="https://bronsonelliott.github.io/ai-digest-podcast/episodes/digest-2026-12-26.mp3" length="27701421" type="audio/mpeg"/>
+      <guid isPermaLink="false">digest-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 05:00:04 -0600</pubDate>
+      <itunes:duration>28:51</itunes:duration>
+    </item>
+    <item>
+      <title>AI Daily Digest - December 25, 2026</title>
+      <description>Daily AI newsletter briefing for December 25, 2026.</description>
+      <enclosure url="https://bronsonelliott.github.io/ai-digest-podcast/episodes/digest-2026-12-25.mp3" length="28120365" type="audio/mpeg"/>
+      <guid isPermaLink="false">digest-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 05:00:02 -0600</pubDate>
+      <itunes:duration>29:17</itunes:duration>
+    </item>
+    <item>
+      <title>AI Daily Digest - December 24, 2026</title>
+      <description>Daily AI newsletter briefing for December 24, 2026.</description>
+      <enclosure url="https://bronsonelliott.github.io/ai-digest-podcast/episodes/digest-2026-12-24.mp3" length="29948973" type="audio/mpeg"/>
+      <guid isPermaLink="false">digest-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:05 -0600</pubDate>
+      <itunes:duration>31:11</itunes:duration>
+    </item>
+    <item>
+      <title>AI Daily Digest - December 23, 2026</title>
+      <description>Daily AI newsletter briefing for December 23, 2026.</description>
+      <enclosure url="https://bronsonelliott.github.io/ai-digest-podcast/episodes/digest-2026-12-23.mp3" length="30429741" type="audio/mpeg"/>
+      <guid isPermaLink="false">digest-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 05:00:03 -0600</pubDate>
+      <itunes:duration>31:41</itunes:duration>
+    </item>
+    <item>
+      <title>AI Daily Digest - December 22, 2026</title>
+      <description>Daily AI newsletter briefing for December 22, 2026.</description>
+      <enclosure url="https://bronsonelliott.github.io/ai-digest-podcast/episodes/digest-2026-12-22.mp3" length="28134957" type="audio/mpeg"/>
+      <guid isPermaLink="false">digest-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 05:00:04 -0600</pubDate>
+      <itunes:duration>29:18</itunes:duration>
+    </item>
+    <item>
+      <title>AI Daily Digest - December 21, 2026</title>
+      <description>Daily AI newsletter briefing for December 21, 2026.</description>
+      <enclosure url="https://bronsonelliott.github.io/ai-digest-podcast/episodes/digest-2026-12-21.mp3" length="29429037" type="audio/mpeg"/>
+      <guid isPermaLink="false">digest-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 05:00:05 -0600</pubDate>
+      <itunes:duration>30:39</itunes:duration>
+    </item>
+    <item>
+      <title>AI Daily Digest - December 20, 2026</title>
+      <description>Daily AI newsletter briefing for December 20, 2026.</description>
+      <enclosure url="https://bronsonelliott.github.io/ai-digest-podcast/episodes/digest-2026-12-20.mp3" length="27386925" type="audio/mpeg"/>
+      <guid isPermaLink="false">digest-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 05:00:05 -0600</pubDate>
+      <itunes:duration>28:31</itunes:duration>
+    </item>
+    <item>
+      <title>AI Daily Digest - December 19, 2026</title>
+      <description>Daily AI newsletter briefing for December 19, 2026.</description>
+      <enclosure url="https://bronsonelliott.github.io/ai-digest-podcast/episodes/digest-2026-12-19.mp3" length="30251565" type="audio/mpeg"/>
+      <guid isPermaLink="false">digest-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:05 -0600</pubDate>
+      <itunes:duration>31:30</itunes:duration>
+    </item>
+    <!-- EPISODES_END -->
+
+  </channel>
+</rss>
